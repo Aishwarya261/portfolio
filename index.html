@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Portfolio</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+<script>
+(function(){
+emailjs.init("wpt5Najf4S-7NGGT9");
+})();
+</script>
+
+</head>
+<body>
+
+<button class="dark-btn" onclick="toggleDarkMode()">🌙</button>
+
+<header class="fade">
+<h1>U AISHWARYA</h1>
+<p><strong>Contact:</strong> 9381981261</p>
+<p><strong>Email:</strong> aishwaryaishu062@gmail.com</p>
+<p><strong>USN:</strong> 1VA23CD115</p>
+</header>
+
+<section class="fade">
+<h2>Education</h2>
+
+<div class="card">
+<h3>B.Tech – CSE (Data Science)</h3>
+<p>SVIT College | 2023–2027</p>
+</div>
+
+<div class="card">
+<h3> Intermediate</h3>
+<p>Balayesu Vidyalaya | 2021-2023</p>
+</div>
+
+<div class="card">
+<h3>School</h3>
+<p>PBHSchool | 2021</p>
+</div>
+</section>
+
+<section class="fade">
+<h2>Projects</h2>
+
+<input type="text" id="projectName" placeholder="Project Name">
+<input type="text" id="projectDesc" placeholder="Project Description">
+<button onclick="addProject()">+ Add Project</button>
+
+<ul id="projectList"></ul>
+</section>
+
+<section class="fade">
+<h2>Contact Me</h2>
+
+<form onsubmit="sendEmail(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="email" id="email" placeholder="Your Email" required>
+<textarea id="message" placeholder="Write your message here..." required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<p class="note">
+If you find my portfolio interesting, feel free to send me an email 😊
+</p>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
